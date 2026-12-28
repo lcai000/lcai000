@@ -2,6 +2,6 @@ wouldnt it be cool if we recorded timelapses of ourselves studying and share wit
 
 wait whats the fundamental theorem of calculus again?
 
-$F(x)=\int_a^x f(t) dt$, 
+if $F(x)=\int_a^x f(t) dt$, 
 
 then **[F′](https://fprime.app)**(x) = f(x) ??

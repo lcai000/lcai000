@@ -1,4 +1,4 @@
-wouldnt it be cool if we recorded timelapses of ourselves studying and share with our friends and like we just join this community of locked in people
+wouldnt it be cool if we recorded timelapses of ourselves studying and auto share with our friends and become super locked in
 
 wait whats the fundamental theorem of calculus again?
 
